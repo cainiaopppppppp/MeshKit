@@ -134,6 +134,6 @@ This project is licensed under the MIT License. See [LICENSE](./LICENSE).
 
 [GitHub](https://github.com/cainiaopppppppp/MeshKit) • [Issues](https://github.com/cainiaopppppppp/MeshKit/issues) • [Discussions](https://github.com/cainiaopppppppp/MeshKit/discussions)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=cainiaopppppppp/MeshKit&type=Date)](https://star-history.com/#cainiaopppppppp/MeshKit&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=cainiaopppppppp/MeshKit&type=Date)](https://star-history.dera.page/#cainiaopppppppp/MeshKit&Date)
 
 </div>
